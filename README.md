@@ -4,17 +4,13 @@ This repository is built on top of the official 3D Gaussian Splatting implementa
 
 ## Visual Results
 
-### Quantitative Comparison
-
-![Chart](asset/chart.png)
-
 ### Point and Compression Comparison
 
 ![Point Compare](asset/point_compare.png)
 
-### A/B Visual Comparison
+### Quantitative Comparison
 
-![AB Compare](asset/ab_compare.png)
+![Chart](asset/chart.png)
 
 ## Overview
 
@@ -31,10 +27,6 @@ On top of that, SlimGS introduces compression- and robustness-oriented mechanism
 - Marginal-gain self-supervision for tail Gaussian suppression
 - Optional per-Gaussian threshold gate (importance gating)
 
-Relevant implementation files:
-
-- Training flow: [train.py](train.py)
-- Gaussian model and importance/gate logic: [scene/gaussian_model.py](scene/gaussian_model.py)
 
 ## Project Structure
 
@@ -188,22 +180,9 @@ Notes:
 - Some hyperparameters are read via getattr(opt, key, default); if not registered as CLI args, default values are used
 - To tune these from command line, add them to OptimizationParams in [arguments/__init__.py](arguments/__init__.py)
 
-## Main Command-Line Arguments
+### Visual Comparison
 
-Argument definitions are in: [arguments/__init__.py](arguments/__init__.py)
-
-Common training arguments:
-
-- -s / --source_path: input scene path
-- -m / --model_path: output path
-- --iterations: total iterations (default 30000)
-- --eval: enable train/test split
-- --lambda_dssim: L1 and SSIM blending weight
-- --densify_from_iter / --densify_until_iter
-- --densification_interval
-- --opacity_reset_interval
-- --optimizer_type: default or sparse_adam
-- --disable_viewer: disable network viewer
+![AB Compare](asset/ab_compare.png)
 
 ## FAQ
 
