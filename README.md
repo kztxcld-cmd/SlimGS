@@ -2,6 +2,20 @@
 
 This repository is built on top of the official 3D Gaussian Splatting implementation, with enhanced training strategies for Gaussian importance learning and compression stability. The goal is to reduce redundant Gaussians and improve controllable compression while preserving reconstruction quality.
 
+## Visual Results
+
+### Quantitative Comparison
+
+![Chart](asset/chart.png)
+
+### Point and Compression Comparison
+
+![Point Compare](asset/point_compare.png)
+
+### A/B Visual Comparison
+
+![AB Compare](asset/ab_compare.png)
+
 ## Overview
 
 SlimGS keeps the core 3DGS pipeline:
