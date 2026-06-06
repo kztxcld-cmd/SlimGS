@@ -133,32 +133,6 @@ Default output folders:
 - <output_path>/train/ours_<iter>/renders
 - <output_path>/test/ours_<iter>/renders
 
-## Metrics
-
-Compute SSIM/PSNR/LPIPS for one or more model folders:
-
-python metrics.py -m <model_path_1> <model_path_2>
-
-Evaluation outputs are written to each model folder:
-
-- results.json
-- per_view.json
-
-## One-Click Full Evaluation
-
-Use [full_eval.py](full_eval.py) for batch training, rendering, and metric aggregation. Example:
-
-python full_eval.py --mipnerf360 <m360_root> --tanksandtemples <tat_root> --deepblending <db_root> --output_path ./eval
-
-Optional flags:
-
-- --skip_training
-- --skip_rendering
-- --skip_metrics
-- --fast
-- --aa
-- --use_depth
-- --use_expcomp
 
 ## SlimGS Training Strategy
 
